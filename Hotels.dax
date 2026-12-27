@@ -1,0 +1,9 @@
+RevPAR = DIVIDE(SUM(Hotels[RoomRevenue]), SUM(Hotels[Available]))
+
+ADR = DIVIDE(SUM(Hotels[RoomRevenue]), SUM(Hotels[Occupied]))
+
+Realization rate = DIVIDE(SUM(Hotels[Occupied]), SUM(Hotels[Booked]))
+
+Occupancy = DIVIDE(SUM(Hotels[Occupied]), SUM(Hotels[Available]))
+
+Net revenue = SUM(Hotels[Net])
